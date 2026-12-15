@@ -477,15 +477,20 @@ footer{
    ANIMAZIONI
    ========================= */
 
+/* Content remains visible even if JavaScript fails. */
 .reveal{
-  opacity:0;
-  transform:translateY(18px);
-  transition:.65s
+  opacity:1;
+  transform:none;
+  transition:none
 }
 
 .reveal.visible{
-  opacity:1;
-  transform:none
+  animation:czs-reveal .65s ease both
+}
+
+@keyframes czs-reveal{
+  from{opacity:.65;transform:translateY(18px)}
+  to{opacity:1;transform:none}
 }
 
 
@@ -604,4 +609,25 @@ footer{
     grid-template-columns:1fr
   }
 
+}
+
+/* Navigation fallback and reduced motion */
+@media (max-width:680px){
+  .site-header:not(.menu-ready){flex-wrap:wrap;gap:12px}
+  .site-header:not(.menu-ready) .menu-toggle{display:none}
+  .site-header:not(.menu-ready) .main-nav{
+    display:flex;
+    position:static;
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap:10px 16px;
+    padding:0;
+    width:100%;
+    background:transparent
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal.visible{animation:none}
 }
