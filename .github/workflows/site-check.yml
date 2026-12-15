@@ -1,0 +1,24 @@
+name: CZS - Controlli sito
+
+on:
+  push:
+    branches: [development]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Sintassi JavaScript
+        run: node --check script.js
+      - name: Controlli HTML e risorse
+        run: python3 .github/scripts/check_site.py
