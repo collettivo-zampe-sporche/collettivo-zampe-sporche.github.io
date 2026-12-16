@@ -3,23 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sito ufficiale del Collettivo Zampe Sporche." />
+  <meta name="description" content="Collettivo Zampe Sporche: progetto musicale, artisti, discografia e link ufficiali. Rap, R&amp;B, country, elettronica e dancehall." />
+  <link rel="canonical" href="https://collettivo-zampe-sporche.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="Collettivo Zampe Sporche" />
+  <meta property="og:title" content="Collettivo Zampe Sporche" />
+  <meta property="og:description" content="Una crew. Troppe code. Pessime idee. Scopri il progetto musicale, gli artisti e le release del CZS." />
+  <meta property="og:url" content="https://collettivo-zampe-sporche.github.io/" />
   <title>Collettivo Zampe Sporche</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Salta al contenuto</a>
 
   <header class="site-header">
     <a class="brand" href="#home">CZS.</a>
 
-    <button class="menu-toggle" aria-label="Apri menu" aria-expanded="false">
+    <button type="button" class="menu-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="main-nav">
       <span></span>
       <span></span>
       <span></span>
     </button>
 
-    <nav class="main-nav">
+    <nav id="main-nav" class="main-nav" aria-label="Navigazione principale">
       <a href="#about">CHI SIAMO</a>
       <a href="#mastermind">BEHIND THE PAWZ</a>
       <a href="#crew">CREW</a>
@@ -28,7 +36,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
 
     <!-- HERO -->
 
@@ -109,7 +117,7 @@
       <div class="mastermind-grid">
 
         <div class="mastermind-photo reveal">
-          <img src="images/pawfect portrait github.jpg" alt="Dr. PawFect Beat">
+          <img src="images/pawfect portrait github.jpg" alt="Dr. PawFect Beat" loading="lazy">
         </div>
 
         <div class="mastermind-copy reveal">
@@ -153,7 +161,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/baldur portrait github.jpg" alt="Baldur">
+            <img src="images/baldur portrait github.jpg" alt="Baldur" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -173,7 +181,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/zack portrait github.jpg" alt="Zack">
+            <img src="images/zack portrait github.jpg" alt="Zack" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -195,7 +203,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/lilith portrait github.jpg" alt="Lilith">
+            <img src="images/lilith portrait github.jpg" alt="Lilith" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -217,7 +225,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/sauron portrait github.jpg" alt="Sauron">
+            <img src="images/sauron portrait github.jpg" alt="Sauron" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -239,7 +247,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/leela portrait github.jpg" alt="Leela">
+            <img src="images/leela portrait github.jpg" alt="Leela" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -260,7 +268,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/happy portrait github.jpg" alt="Happy">
+            <img src="images/happy portrait github.jpg" alt="Happy" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -280,7 +288,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/jayj portrait github.jpg" alt="Jay J">
+            <img src="images/jayj portrait github.jpg" alt="Jay J" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -301,7 +309,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/dante portrait github.jpg" alt="Dante">
+            <img src="images/dante portrait github.jpg" alt="Dante" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -320,9 +328,37 @@
           </div>
         </article>
 
+        <!-- WIP: approvare soprannome e biografia, aggiungere ritratto, poi rimuovere hidden. -->
+        <article class="member-card reveal" id="member-freyja" hidden data-status="wip">
+          <div class="member-photo placeholder" aria-hidden="true">
+            <span>F</span>
+          </div>
+          <div class="member-info">
+            <div>
+              <h3>Freyja</h3>
+              <p>Emo Punk</p>
+            </div>
+            <p>Sorella di Skadi, Freyja porta nel Collettivo il disagio di chi non ha nessuna intenzione di adeguarsi. Tra emo-punk, introspezione e insofferenza per le regole, racconta le contraddizioni di chi sta crescendo. Condivide con la sorella il debutto, non il suo modo di affrontare il mondo.</p>
+          </div>
+        </article>
+
+        <!-- WIP: approvare soprannome e biografia, aggiungere ritratto, poi rimuovere hidden. -->
+        <article class="member-card reveal" id="member-skadi" hidden data-status="wip">
+          <div class="member-photo placeholder" aria-hidden="true">
+            <span>S</span>
+          </div>
+          <div class="member-info">
+            <div>
+              <h3>Skadi</h3>
+              <p>Metal Kitten</p>
+            </div>
+            <p>Skadi è la sorella di Freyja e ha trovato nel metal il suo modo di farsi sentire. Chitarre pesanti, growl e rabbia da vendere, ma dietro tutta quella aggressività c'è ancora una gattina che ha paura del buio. Nemmeno il volume al massimo risolve tutto.</p>
+          </div>
+        </article>
+
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/otello portrait github.jpg" alt="Otello">
+            <img src="images/otello portrait github.jpg" alt="Otello" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -343,7 +379,7 @@
 
         <article class="member-card reveal">
           <div class="member-photo">
-            <img src="images/bruce portrait github.jpg" alt="Bruce">
+            <img src="images/bruce portrait github.jpg" alt="Bruce" loading="lazy">
           </div>
           <div class="member-info">
             <div>
@@ -387,7 +423,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/pwa cover github.jpg" alt="PWA - Paws With Attitude">
+            <img src="images/pwa cover github.jpg" alt="PWA - Paws With Attitude" loading="lazy">
           </div>
 
           <div class="release-number">#01</div>
@@ -403,9 +439,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/7d2c8rDQwjmTeHunsQxXFO" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0GN54QXB2" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/p-w-a-paws-with-attitude/1878166677" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/7d2c8rDQwjmTeHunsQxXFO" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta PWA — Paws With Attitude">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0GN54QXB2" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta PWA — Paws With Attitude">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/p-w-a-paws-with-attitude/1878166677" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta PWA — Paws With Attitude">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -416,7 +452,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/9 vite cover github.jpg" alt="9 Vite - Baldur">
+            <img src="images/9 vite cover github.jpg" alt="9 Vite - Baldur" loading="lazy">
           </div>
 
           <div class="release-number">#02</div>
@@ -432,9 +468,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/0gW98bTR8jJ7GJy8dloxEf" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0GQ2QSS65" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/9-vite/1881012814" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/0gW98bTR8jJ7GJy8dloxEf" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta 9 Vite">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0GQ2QSS65" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta 9 Vite">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/9-vite/1881012814" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta 9 Vite">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -445,7 +481,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/non sono una gatta morta cover github.jpg" alt="Non sono una gatta morta - Lilith">
+            <img src="images/non sono una gatta morta cover github.jpg" alt="Non sono una gatta morta - Lilith" loading="lazy">
           </div>
 
           <div class="release-number">#03</div>
@@ -460,9 +496,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/1JSkWZJdZlMSwWFR3OuAo9" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0GT77DXWV" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/non-sono-una-gatta-morta-ep/1886696094" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/1JSkWZJdZlMSwWFR3OuAo9" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Non sono una gatta morta">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0GT77DXWV" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Non sono una gatta morta">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/non-sono-una-gatta-morta-ep/1886696094" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Non sono una gatta morta">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -473,7 +509,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/fuori per pessima condotta cover github.jpg" alt="Fuori per pessima condotta - Zack">
+            <img src="images/fuori per pessima condotta cover github.jpg" alt="Fuori per pessima condotta - Zack" loading="lazy">
           </div>
 
           <div class="release-number">#04</div>
@@ -489,9 +525,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/7oHKus27HV81VtTgGleN2v" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0H3R2JK12" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/fuori-per-pessima-condotta/6776089152" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/7oHKus27HV81VtTgGleN2v" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Fuori per pessima condotta">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0H3R2JK12" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Fuori per pessima condotta">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/fuori-per-pessima-condotta/6776089152" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Fuori per pessima condotta">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -502,7 +538,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/piu cibo per me cover github.jpg" alt="Più cibo per me - Dante">
+            <img src="images/piu cibo per me cover github.jpg" alt="Più cibo per me - Dante" loading="lazy">
           </div>
 
           <div class="release-number">#05</div>
@@ -518,9 +554,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/3oaswgn7n662mLKqefluUj" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0H9ZB8G11" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/pi%C3%B9-cibo-per-me-single/6793541250" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/3oaswgn7n662mLKqefluUj" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Più cibo per me">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0H9ZB8G11" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Più cibo per me">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/pi%C3%B9-cibo-per-me-single/6793541250" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Più cibo per me">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -531,7 +567,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/nove vite dopo cover github.jpg" alt="Nove vite dopo - Baldur">
+            <img src="images/nove vite dopo cover github.jpg" alt="Nove vite dopo - Baldur" loading="lazy">
           </div>
 
           <div class="release-number">#06</div>
@@ -547,9 +583,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/67Lr35OJMRzjfGMPlN5TcY" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0H9Z8NST3" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/nove-vite-dopo-single/6793584448" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/67Lr35OJMRzjfGMPlN5TcY" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Nove vite dopo">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0H9Z8NST3" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Nove vite dopo">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/nove-vite-dopo-single/6793584448" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Nove vite dopo">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -560,7 +596,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/giu le zampe dal collettivo cover github.jpg" alt="Giù le zampe dal Collettivo">
+            <img src="images/giu le zampe dal collettivo cover github.jpg" alt="Giù le zampe dal Collettivo" loading="lazy">
           </div>
 
           <div class="release-number">#07</div>
@@ -576,9 +612,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/intl-it/album/3N4EGDTXIYpYO3Sc00O4Vr?si=lP_-JMCoTmiVpN_lW7pAdQ" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0HFDPXZP9?marketplaceId=APJ6JRA9NG5V4&amp;musicTerritory=IT&amp;ref=dm_sh_cTucGlC4kO2ahTX3Ohflro4gq" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/gi%C3%B9-le-zampe-dal-collettivo/6801907554" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/intl-it/album/3N4EGDTXIYpYO3Sc00O4Vr?si=lP_-JMCoTmiVpN_lW7pAdQ" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Giù le zampe dal Collettivo">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0HFDPXZP9?marketplaceId=APJ6JRA9NG5V4&amp;musicTerritory=IT&amp;ref=dm_sh_cTucGlC4kO2ahTX3Ohflro4gq" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Giù le zampe dal Collettivo">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/gi%C3%B9-le-zampe-dal-collettivo/6801907554" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Giù le zampe dal Collettivo">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -588,7 +624,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/cattive abitudini cover github.jpg" alt="Cattive Abitudini - Lilith">
+            <img src="images/cattive abitudini cover github.jpg" alt="Cattive Abitudini - Lilith" loading="lazy">
           </div>
 
           <div class="release-number">#08</div>
@@ -605,9 +641,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/intl-it/album/0k86Jn8JMBUrKapoUfevMq?si=XKvfzD8pSJi5oKooKgWepw" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0HFT69LBG?marketplaceId=APJ6JRA9NG5V4&amp;musicTerritory=IT&amp;ref=dm_sh_G6UVgEMZOBkBRHTkwEvHVsGTE" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/cattive-abitudini-single/6803215554" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/intl-it/album/0k86Jn8JMBUrKapoUfevMq?si=XKvfzD8pSJi5oKooKgWepw" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Cattive Abitudini">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0HFT69LBG?marketplaceId=APJ6JRA9NG5V4&amp;musicTerritory=IT&amp;ref=dm_sh_G6UVgEMZOBkBRHTkwEvHVsGTE" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Cattive Abitudini">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/cattive-abitudini-single/6803215554" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Cattive Abitudini">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -618,7 +654,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/country life cover github.jpg" alt="Country Life - Happy & Jay J">
+            <img src="images/country life cover github.jpg" alt="Country Life - Happy & Jay J" loading="lazy">
           </div>
 
           <div class="release-number">#09</div>
@@ -634,9 +670,9 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/3kxapUygV4Am8cZHLU3phO?si=_2zvS4HCSeKHqygRgCKZSw" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0HKT8LGSQ?ref=dm_sh_26uZZE7SsysgdqTMw9GJHPKho" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/country-life/6815590371" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/3kxapUygV4Am8cZHLU3phO?si=_2zvS4HCSeKHqygRgCKZSw" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta Country Life">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0HKT8LGSQ?ref=dm_sh_26uZZE7SsysgdqTMw9GJHPKho" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta Country Life">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/country-life/6815590371" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta Country Life">APPLE MUSIC ↗</a>
           </div>
 
         </article>
@@ -647,7 +683,7 @@
         <article class="release-card reveal">
 
           <div class="cover">
-            <img src="images/la gatta che amava la synthwave cover github.jpg" alt="La gatta che amava la synthwave - Lilith">
+            <img src="images/la gatta che amava la synthwave cover github.jpg" alt="La gatta che amava la synthwave - Lilith" loading="lazy">
           </div>
 
           <div class="release-number">#10</div>
@@ -663,11 +699,59 @@
 
           <div class="release-streaming">
             <span>ASCOLTALO QUI</span>
-            <a href="https://open.spotify.com/album/4EtRUAiww2prSalParuHk2?si=zGd73TBjSQCS9UXj6C-Otg" target="_blank" rel="noopener noreferrer">SPOTIFY ↗</a>
-            <a href="https://music.amazon.it/albums/B0HKTDJ55K?ref=dm_sh_kMAEyGp8YvYPrumfO4rTJcFI1" target="_blank" rel="noopener noreferrer">AMAZON MUSIC ↗</a>
-            <a href="https://music.apple.com/it/album/la-gatta-che-amava-la-synthwave/6815603080" target="_blank" rel="noopener noreferrer">APPLE MUSIC ↗</a>
+            <a href="https://open.spotify.com/album/4EtRUAiww2prSalParuHk2?si=zGd73TBjSQCS9UXj6C-Otg" target="_blank" rel="noopener noreferrer" aria-label="SPOTIFY: ascolta La gatta che amava la synthwave">SPOTIFY ↗</a>
+            <a href="https://music.amazon.it/albums/B0HKTDJ55K?ref=dm_sh_kMAEyGp8YvYPrumfO4rTJcFI1" target="_blank" rel="noopener noreferrer" aria-label="AMAZON MUSIC: ascolta La gatta che amava la synthwave">AMAZON MUSIC ↗</a>
+            <a href="https://music.apple.com/it/album/la-gatta-che-amava-la-synthwave/6815603080" target="_blank" rel="noopener noreferrer" aria-label="APPLE MUSIC: ascolta La gatta che amava la synthwave">APPLE MUSIC ↗</a>
           </div>
 
+        </article>
+
+        <!-- WIP: approvare descrizione, numero, copertina e URL; rimuovere hidden solo dopo approvazione. -->
+        <article class="release-card reveal" id="release-xmas-with-attitude" hidden data-status="wip" data-release-date="2026-12-18">
+          <div class="cover placeholder" aria-hidden="true"><span>WIP</span></div>
+          <div class="release-number">#11</div>
+          <h3>Xmas With Attitude</h3>
+          <p class="release-artist">Collettivo Zampe Sporche</p>
+          <p class="release-description">Jingle Bells in versione dancehall. Se vi aspettavate un Natale tranquillo, avete sbagliato casa.</p>
+          <div class="release-streaming">
+            <span>ASCOLTALO QUI</span>
+            <!-- Inserire gli href ufficiali e rimuovere aria-disabled quando disponibili. -->
+            <a aria-disabled="true">SPOTIFY ↗</a>
+            <a aria-disabled="true">AMAZON MUSIC ↗</a>
+            <a aria-disabled="true">APPLE MUSIC ↗</a>
+          </div>
+        </article>
+
+        <!-- WIP: approvare descrizione, numero, copertina e URL; rimuovere hidden solo dopo approvazione. -->
+        <article class="release-card reveal" id="release-freyja-skadi-ep" hidden data-status="wip" data-release-date="TBA">
+          <div class="cover placeholder" aria-hidden="true"><span>WIP</span></div>
+          <div class="release-number">#12</div>
+          <h3>EP di debutto — Titolo da definire</h3>
+          <p class="release-artist">Freyja &amp; Skadi</p>
+          <p class="release-description">Due sorelle, un brano a testa. Freyja porta l'emo-punk, Skadi il metal. Il Collettivo ha appena perso il controllo del volume.</p>
+          <div class="release-streaming">
+            <span>ASCOLTALO QUI</span>
+            <!-- Inserire gli href ufficiali e rimuovere aria-disabled quando disponibili. -->
+            <a aria-disabled="true">SPOTIFY ↗</a>
+            <a aria-disabled="true">AMAZON MUSIC ↗</a>
+            <a aria-disabled="true">APPLE MUSIC ↗</a>
+          </div>
+        </article>
+
+        <!-- WIP: approvare descrizione, numero, copertina e URL; rimuovere hidden solo dopo approvazione. -->
+        <article class="release-card reveal" id="release-all-pawz-on-me" hidden data-status="wip" data-release-date="TBA">
+          <div class="cover placeholder" aria-hidden="true"><span>WIP</span></div>
+          <div class="release-number">#13</div>
+          <h3>All Pawz On Me</h3>
+          <p class="release-artist">Baldur</p>
+          <p class="release-description">Tutti gli occhi sul gatto nero. E questa volta, a Baldur sembra andare benissimo così.</p>
+          <div class="release-streaming">
+            <span>ASCOLTALO QUI</span>
+            <!-- Inserire gli href ufficiali e rimuovere aria-disabled quando disponibili. -->
+            <a aria-disabled="true">SPOTIFY ↗</a>
+            <a aria-disabled="true">AMAZON MUSIC ↗</a>
+            <a aria-disabled="true">APPLE MUSIC ↗</a>
+          </div>
         </article>
 
 
